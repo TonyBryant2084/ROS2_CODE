@@ -1,0 +1,39 @@
+{
+    "configurations": [
+
+        {
+            "name": "Linux",
+
+            // 路径首字符为/是系统绝对路径（从磁盘根目录查找），无/则为工作区相对路径（从工作区根目录查找）
+            "includePath": [
+                
+                // 1
+                "${workspaceFolder}/**", // 等价于 "**"
+                
+                // 2
+                "/opt/ros/humble/include/**",
+                
+                // 3. self-defined message interface for topic communication 
+                "${workspaceFolder}/plumbing/1_topic_communication/2_self-defined_message/install/interfaces/include/interfaces/",
+                
+                // 4. self-defined service interface for service communication
+                "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/include/interfaces/"
+
+            ],
+
+            "defines": [],
+
+            "compilerPath": "/usr/bin/gcc",
+
+            "cStandard": "c17",
+
+            "cppStandard": "gnu++17",
+
+            "intelliSenseMode": "linux-gcc-x64"
+
+        }
+
+    ],
+
+    "version": 4
+}
