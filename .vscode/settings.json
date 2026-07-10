@@ -5,7 +5,10 @@
         "${workspaceFolder}/plumbing/1_topic_communication/2_self-defined_message/install/interfaces/local/lib/python3.10/dist-packages/",
 
         // 2. self-defined service interface for service communication
-        "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/local/lib/python3.10/dist-packages/"
+        "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/local/lib/python3.10/dist-packages/",
+
+        // 3. self-defined action interface for action communication
+        "${workspaceFolder}/plumbing/3_action_communication/install/interfaces/local/lib/python3.10/dist-packages/"
     ],
     
     "python.autoComplete.extraPaths": [
@@ -14,6 +17,9 @@
         "${workspaceFolder}/plumbing/1_topic_communication/2_self-defined_message/install/interfaces/local/lib/python3.10/dist-packages/",
 
         // 2. self-defined service interface for service communication
-        "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/local/lib/python3.10/dist-packages/"
+        "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/local/lib/python3.10/dist-packages/",
+
+        // 3. self-defined action interface for action communication
+        "${workspaceFolder}/plumbing/3_action_communication/install/interfaces/local/lib/python3.10/dist-packages/"
     ]
 }

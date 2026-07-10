@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>interfaces</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="TonyBryant2084@gmail.com">tony</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 1. 构建工具依赖：提供消息/服务/动作接口代码生成工具 -->
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <!-- 2. 动作接口基础依赖：定义Action标准消息结构，创建.action文件必须依赖 -->
+  <depend>action_msgs</depend>
+
+  <!-- 3. 编译期依赖：编译阶段加载接口生成器，用于解析srv/msg/action文件 -->
+  <build_depend>rosidl_default_generators</build_depend>
+
+  <!-- 4. 运行期依赖：程序运行时加载消息接口动态库，否则会报类型找不到 -->
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- 5. 将当前包归类为ROS接口包，环境脚本自动识别加载自定义msg/srv/action -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

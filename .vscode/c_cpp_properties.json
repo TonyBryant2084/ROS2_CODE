@@ -17,8 +17,10 @@
                 "${workspaceFolder}/plumbing/1_topic_communication/2_self-defined_message/install/interfaces/include/interfaces/",
                 
                 // 4. self-defined service interface for service communication
-                "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/include/interfaces/"
+                "${workspaceFolder}/plumbing/2_service_communication/install/interfaces/include/interfaces/",
 
+                // 5. self-defined action interface for action communication
+                "${workspaceFolder}/plumbing/3_action_communication/install/interfaces/include/interfaces"
             ],
 
             "defines": [],
